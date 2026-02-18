@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ស្រលាញ់បងអត់?</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg,#ff758c,#ff7eb3);
+      font-family: Arial, sans-serif;
+      overflow:hidden;
+    }
+
+    h1{
+      color:white;
+      font-size:28px;
+      text-align:center;
+    }
+
+    button{
+      padding:12px 25px;
+      font-size:18px;
+      border:none;
+      border-radius:30px;
+      cursor:pointer;
+      margin:10px;
+      transition:0.3s;
+    }
+
+    #yes{
+      background:white;
+      color:#ff4d6d;
+    }
+
+    #no{
+      background:#ff4d6d;
+      color:white;
+      position:absolute;
+    }
+
+    button:hover{
+      transform:scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>❤️ ស្រលាញ់បងអត់? ❤️</h1>
+
+  <button id="yes" onclick="alert('អត់ ❤️🥰')">លាញ់</button>
+  <button id="no">លាញ</button>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", function(){
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight
